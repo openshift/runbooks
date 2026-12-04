@@ -3,7 +3,7 @@
 ## Meaning
 
 This alert fires when no `virt-operator` pod in a `Ready` state has been
-detected for 10 minutes.
+detected for 10 minutes, while at least one `virt-operator` pod is running.
 
 The `virt-operator` is the first Operator to start in a cluster. Its primary
 responsibilities include the following:
